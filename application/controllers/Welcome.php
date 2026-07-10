@@ -89,4 +89,7 @@ class Welcome extends CI_Controller {
 
 		return redirect('welcome/view');
 	}
+	public function test(){
+		echo 'hi';
+	}
 }
